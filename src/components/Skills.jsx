@@ -5,18 +5,15 @@ const Skills = () => {
   const { language } = useContext(LanguageContext);
 
   const technicalSkills = [
-    { name: 'HTML', level: 90 },
-    { name: 'CSS', level: 85 },
-    { name: 'JavaScript', level: 80 },
-    { name: 'React.js', level: 75 },
-    { name: 'Node.js', level: 70 },
-    { name: 'Express.js', level: 70 },
-    { name: 'Flask', level: 65 },
-    { name: 'Python', level: 70 },
-    { name: 'MongoDB', level: 65 },
+    { name: 'HTML / CSS / Tailwind CSS', level: 90 },
+    { name: 'JavaScript (ES6+)', level: 85 },
+    { name: 'React.js (Vite)', level: 80 },
+    { name: 'Node.js & Express.js (MVC)', level: 75 },
+    { name: 'Gemini AI API & Prompt Engineering', level: 75 },
+    { name: 'Python & Flask', level: 70 },
+    { name: 'MongoDB Atlas & Mongoose', level: 75 },
     { name: 'MySQL', level: 70 },
-    { name: 'Git', level: 75 },
-
+    { name: 'Git & GitHub', level: 80 },
   ];
 
   const softSkills = {
